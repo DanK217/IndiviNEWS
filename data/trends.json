@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-11-28T03:04:58.251Z",
+  "generatedAt": "2026-11-29T01:51:28.440Z",
   "range": {
     "from": "2026-07-05",
-    "to": "2026-11-28",
-    "days": 147
+    "to": "2026-11-29",
+    "days": 148
   },
   "totals": {
-    "headlines": 2935,
-    "keywords": 3676,
+    "headlines": 2955,
+    "keywords": 3690,
     "perSource": [
       {
         "source": "Hacker News",
-        "count": 730
+        "count": 735
       },
       {
         "source": "はてなブックマーク",
-        "count": 735
+        "count": 740
       },
       {
         "source": "Zenn",
-        "count": 735
+        "count": 740
       },
       {
         "source": "Publickey",
-        "count": 735
+        "count": 740
       }
     ]
   },
@@ -248,10 +248,10 @@
       "week": "2026-W48",
       "label": "11/23",
       "counts": [
-        30,
-        30,
-        30,
-        30
+        35,
+        35,
+        35,
+        35
       ]
     }
   ],
@@ -259,12 +259,12 @@
     {
       "key": "ai",
       "term": "AI",
-      "count": 608
+      "count": 610
     },
     {
       "key": "claude",
       "term": "Claude",
-      "count": 178
+      "count": 179
     },
     {
       "key": "code",
@@ -279,7 +279,7 @@
     {
       "key": "aws",
       "term": "AWS",
-      "count": 130
+      "count": 132
     },
     {
       "key": "cloud",
@@ -289,7 +289,7 @@
     {
       "key": "github",
       "term": "GitHub",
-      "count": 78
+      "count": 81
     },
     {
       "key": "cloudflare",
@@ -309,7 +309,7 @@
     {
       "key": "llm",
       "term": "LLM",
-      "count": 67
+      "count": 68
     },
     {
       "key": "microsoft",
@@ -324,7 +324,7 @@
     {
       "key": "web",
       "term": "Web",
-      "count": 59
+      "count": 60
     },
     {
       "key": "agent",
@@ -337,19 +337,19 @@
       "count": 56
     },
     {
+      "key": "mcp",
+      "term": "MCP",
+      "count": 51
+    },
+    {
       "key": "database",
       "term": "database",
       "count": 50
     },
     {
-      "key": "mcp",
-      "term": "MCP",
-      "count": 50
-    },
-    {
       "key": "postgresql",
       "term": "PostgreSQL",
-      "count": 46
+      "count": 47
     },
     {
       "key": "typescript",
@@ -380,7 +380,7 @@
   "keywordTrend": [
     {
       "term": "AI",
-      "total": 608,
+      "total": 610,
       "weekly": [
         1,
         21,
@@ -403,12 +403,12 @@
         33,
         26,
         42,
-        29
+        31
       ]
     },
     {
       "term": "Claude",
-      "total": 178,
+      "total": 179,
       "weekly": [
         0,
         14,
@@ -431,7 +431,7 @@
         6,
         3,
         9,
-        8
+        9
       ]
     },
     {
@@ -492,7 +492,7 @@
     },
     {
       "term": "AWS",
-      "total": 130,
+      "total": 132,
       "weekly": [
         0,
         2,
@@ -515,7 +515,7 @@
         7,
         12,
         5,
-        5
+        7
       ]
     },
     {
@@ -548,7 +548,7 @@
     },
     {
       "term": "GitHub",
-      "total": 78,
+      "total": 81,
       "weekly": [
         0,
         6,
@@ -571,7 +571,7 @@
         22,
         3,
         4,
-        1
+        4
       ]
     },
     {
