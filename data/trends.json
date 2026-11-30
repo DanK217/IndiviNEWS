@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-11-29T01:51:28.440Z",
+  "generatedAt": "2026-11-30T02:25:20.961Z",
   "range": {
     "from": "2026-07-05",
-    "to": "2026-11-29",
-    "days": 148
+    "to": "2026-11-30",
+    "days": 149
   },
   "totals": {
-    "headlines": 2955,
-    "keywords": 3690,
+    "headlines": 2975,
+    "keywords": 3701,
     "perSource": [
       {
         "source": "Hacker News",
-        "count": 735
+        "count": 740
       },
       {
         "source": "はてなブックマーク",
-        "count": 740
+        "count": 745
       },
       {
         "source": "Zenn",
-        "count": 740
+        "count": 745
       },
       {
         "source": "Publickey",
-        "count": 740
+        "count": 745
       }
     ]
   },
@@ -253,18 +253,28 @@
         35,
         35
       ]
+    },
+    {
+      "week": "2026-W49",
+      "label": "11/30",
+      "counts": [
+        5,
+        5,
+        5,
+        5
+      ]
     }
   ],
   "keywordTotal": [
     {
       "key": "ai",
       "term": "AI",
-      "count": 610
+      "count": 612
     },
     {
       "key": "claude",
       "term": "Claude",
-      "count": 179
+      "count": 180
     },
     {
       "key": "code",
@@ -274,12 +284,12 @@
     {
       "key": "google",
       "term": "Google",
-      "count": 134
+      "count": 135
     },
     {
       "key": "aws",
       "term": "AWS",
-      "count": 132
+      "count": 133
     },
     {
       "key": "cloud",
@@ -304,12 +314,12 @@
     {
       "key": "javascript",
       "term": "JavaScript",
-      "count": 68
+      "count": 69
     },
     {
       "key": "llm",
       "term": "LLM",
-      "count": 68
+      "count": 69
     },
     {
       "key": "microsoft",
@@ -317,14 +327,19 @@
       "count": 63
     },
     {
-      "key": "windows",
-      "term": "Windows",
-      "count": 61
-    },
-    {
       "key": "web",
       "term": "Web",
-      "count": 60
+      "count": 62
+    },
+    {
+      "key": "windows",
+      "term": "Windows",
+      "count": 62
+    },
+    {
+      "key": "linux",
+      "term": "Linux",
+      "count": 57
     },
     {
       "key": "agent",
@@ -332,14 +347,9 @@
       "count": 56
     },
     {
-      "key": "linux",
-      "term": "Linux",
-      "count": 56
-    },
-    {
       "key": "mcp",
       "term": "MCP",
-      "count": 51
+      "count": 52
     },
     {
       "key": "database",
@@ -367,20 +377,20 @@
       "count": 39
     },
     {
-      "key": "openai",
-      "term": "OpenAI",
+      "key": "mac",
+      "term": "Mac",
       "count": 39
     },
     {
-      "key": "mac",
-      "term": "Mac",
-      "count": 38
+      "key": "openai",
+      "term": "OpenAI",
+      "count": 39
     }
   ],
   "keywordTrend": [
     {
       "term": "AI",
-      "total": 610,
+      "total": 612,
       "weekly": [
         1,
         21,
@@ -403,12 +413,13 @@
         33,
         26,
         42,
-        31
+        31,
+        2
       ]
     },
     {
       "term": "Claude",
-      "total": 179,
+      "total": 180,
       "weekly": [
         0,
         14,
@@ -431,7 +442,8 @@
         6,
         3,
         9,
-        9
+        9,
+        1
       ]
     },
     {
@@ -459,12 +471,13 @@
         6,
         1,
         8,
-        7
+        7,
+        0
       ]
     },
     {
       "term": "Google",
-      "total": 134,
+      "total": 135,
       "weekly": [
         2,
         1,
@@ -487,12 +500,13 @@
         11,
         7,
         4,
-        2
+        2,
+        1
       ]
     },
     {
       "term": "AWS",
-      "total": 132,
+      "total": 133,
       "weekly": [
         0,
         2,
@@ -515,7 +529,8 @@
         7,
         12,
         5,
-        7
+        7,
+        1
       ]
     },
     {
@@ -542,6 +557,7 @@
         15,
         12,
         1,
+        0,
         0,
         0
       ]
@@ -571,7 +587,8 @@
         22,
         3,
         4,
-        4
+        4,
+        0
       ]
     },
     {
@@ -599,6 +616,7 @@
         1,
         1,
         3,
+        0,
         0
       ]
     }
@@ -625,7 +643,8 @@
     "11/2",
     "11/9",
     "11/16",
-    "11/23"
+    "11/23",
+    "11/30"
   ],
   "longevity": [
     {
