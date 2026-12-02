@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-01T09:43:00.104Z",
+  "generatedAt": "2026-12-02T16:33:46.841Z",
   "range": {
     "from": "2026-07-05",
-    "to": "2026-12-01",
-    "days": 150
+    "to": "2026-12-03",
+    "days": 151
   },
   "totals": {
-    "headlines": 2995,
-    "keywords": 3717,
+    "headlines": 3015,
+    "keywords": 3741,
     "perSource": [
       {
         "source": "Hacker News",
-        "count": 745
+        "count": 750
       },
       {
         "source": "はてなブックマーク",
-        "count": 750
+        "count": 755
       },
       {
         "source": "Zenn",
-        "count": 750
+        "count": 755
       },
       {
         "source": "Publickey",
-        "count": 750
+        "count": 755
       }
     ]
   },
@@ -258,10 +258,10 @@
       "week": "2026-W49",
       "label": "11/30",
       "counts": [
-        10,
-        10,
-        10,
-        10
+        15,
+        15,
+        15,
+        15
       ]
     }
   ],
@@ -269,12 +269,17 @@
     {
       "key": "ai",
       "term": "AI",
-      "count": 618
+      "count": 625
     },
     {
       "key": "claude",
       "term": "Claude",
       "count": 180
+    },
+    {
+      "key": "aws",
+      "term": "AWS",
+      "count": 140
     },
     {
       "key": "code",
@@ -284,17 +289,12 @@
     {
       "key": "google",
       "term": "Google",
-      "count": 135
-    },
-    {
-      "key": "aws",
-      "term": "AWS",
-      "count": 134
+      "count": 136
     },
     {
       "key": "cloud",
       "term": "Cloud",
-      "count": 82
+      "count": 83
     },
     {
       "key": "github",
@@ -312,14 +312,14 @@
       "count": 70
     },
     {
-      "key": "rust",
-      "term": "Rust",
+      "key": "llm",
+      "term": "LLM",
       "count": 70
     },
     {
-      "key": "llm",
-      "term": "LLM",
-      "count": 69
+      "key": "rust",
+      "term": "Rust",
+      "count": 70
     },
     {
       "key": "web",
@@ -372,6 +372,11 @@
       "count": 41
     },
     {
+      "key": "openai",
+      "term": "OpenAI",
+      "count": 40
+    },
+    {
       "key": "apple",
       "term": "Apple",
       "count": 39
@@ -380,17 +385,12 @@
       "key": "copilot",
       "term": "Copilot",
       "count": 39
-    },
-    {
-      "key": "openai",
-      "term": "OpenAI",
-      "count": 39
     }
   ],
   "keywordTrend": [
     {
       "term": "AI",
-      "total": 618,
+      "total": 625,
       "weekly": [
         1,
         21,
@@ -414,7 +414,7 @@
         26,
         42,
         31,
-        8
+        15
       ]
     },
     {
@@ -444,6 +444,35 @@
         9,
         9,
         1
+      ]
+    },
+    {
+      "term": "AWS",
+      "total": 140,
+      "weekly": [
+        0,
+        2,
+        1,
+        11,
+        3,
+        4,
+        7,
+        1,
+        4,
+        16,
+        10,
+        4,
+        1,
+        6,
+        5,
+        5,
+        12,
+        9,
+        7,
+        12,
+        5,
+        7,
+        8
       ]
     },
     {
@@ -477,7 +506,7 @@
     },
     {
       "term": "Google",
-      "total": 135,
+      "total": 136,
       "weekly": [
         2,
         1,
@@ -501,41 +530,12 @@
         7,
         4,
         2,
-        1
-      ]
-    },
-    {
-      "term": "AWS",
-      "total": 134,
-      "weekly": [
-        0,
-        2,
-        1,
-        11,
-        3,
-        4,
-        7,
-        1,
-        4,
-        16,
-        10,
-        4,
-        1,
-        6,
-        5,
-        5,
-        12,
-        9,
-        7,
-        12,
-        5,
-        7,
         2
       ]
     },
     {
       "term": "Cloud",
-      "total": 82,
+      "total": 83,
       "weekly": [
         0,
         1,
@@ -559,7 +559,7 @@
         1,
         0,
         0,
-        0
+        1
       ]
     },
     {
