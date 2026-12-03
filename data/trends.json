@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-02T16:33:46.841Z",
+  "generatedAt": "2026-12-03T20:51:11.899Z",
   "range": {
     "from": "2026-07-05",
-    "to": "2026-12-03",
-    "days": 151
+    "to": "2026-12-04",
+    "days": 152
   },
   "totals": {
-    "headlines": 3015,
-    "keywords": 3741,
+    "headlines": 3035,
+    "keywords": 3752,
     "perSource": [
       {
         "source": "Hacker News",
-        "count": 750
+        "count": 755
       },
       {
         "source": "はてなブックマーク",
-        "count": 755
+        "count": 760
       },
       {
         "source": "Zenn",
-        "count": 755
+        "count": 760
       },
       {
         "source": "Publickey",
-        "count": 755
+        "count": 760
       }
     ]
   },
@@ -258,10 +258,10 @@
       "week": "2026-W49",
       "label": "11/30",
       "counts": [
-        15,
-        15,
-        15,
-        15
+        20,
+        20,
+        20,
+        20
       ]
     }
   ],
@@ -269,17 +269,17 @@
     {
       "key": "ai",
       "term": "AI",
-      "count": 625
+      "count": 628
     },
     {
       "key": "claude",
       "term": "Claude",
-      "count": 180
+      "count": 181
     },
     {
       "key": "aws",
       "term": "AWS",
-      "count": 140
+      "count": 145
     },
     {
       "key": "code",
@@ -289,12 +289,12 @@
     {
       "key": "google",
       "term": "Google",
-      "count": 136
+      "count": 138
     },
     {
       "key": "cloud",
       "term": "Cloud",
-      "count": 83
+      "count": 84
     },
     {
       "key": "github",
@@ -304,16 +304,16 @@
     {
       "key": "cloudflare",
       "term": "Cloudflare",
-      "count": 70
-    },
-    {
-      "key": "javascript",
-      "term": "JavaScript",
-      "count": 70
+      "count": 72
     },
     {
       "key": "llm",
       "term": "LLM",
+      "count": 71
+    },
+    {
+      "key": "javascript",
+      "term": "JavaScript",
       "count": 70
     },
     {
@@ -344,7 +344,7 @@
     {
       "key": "agent",
       "term": "Agent",
-      "count": 56
+      "count": 57
     },
     {
       "key": "mcp",
@@ -359,7 +359,7 @@
     {
       "key": "postgresql",
       "term": "PostgreSQL",
-      "count": 47
+      "count": 48
     },
     {
       "key": "typescript",
@@ -367,14 +367,14 @@
       "count": 45
     },
     {
+      "key": "openai",
+      "term": "OpenAI",
+      "count": 42
+    },
+    {
       "key": "mac",
       "term": "Mac",
       "count": 41
-    },
-    {
-      "key": "openai",
-      "term": "OpenAI",
-      "count": 40
     },
     {
       "key": "apple",
@@ -390,7 +390,7 @@
   "keywordTrend": [
     {
       "term": "AI",
-      "total": 625,
+      "total": 628,
       "weekly": [
         1,
         21,
@@ -414,12 +414,12 @@
         26,
         42,
         31,
-        15
+        18
       ]
     },
     {
       "term": "Claude",
-      "total": 180,
+      "total": 181,
       "weekly": [
         0,
         14,
@@ -443,12 +443,12 @@
         3,
         9,
         9,
-        1
+        2
       ]
     },
     {
       "term": "AWS",
-      "total": 140,
+      "total": 145,
       "weekly": [
         0,
         2,
@@ -472,7 +472,7 @@
         12,
         5,
         7,
-        8
+        13
       ]
     },
     {
@@ -506,7 +506,7 @@
     },
     {
       "term": "Google",
-      "total": 136,
+      "total": 138,
       "weekly": [
         2,
         1,
@@ -530,12 +530,12 @@
         7,
         4,
         2,
-        2
+        4
       ]
     },
     {
       "term": "Cloud",
-      "total": 83,
+      "total": 84,
       "weekly": [
         0,
         1,
@@ -559,7 +559,7 @@
         1,
         0,
         0,
-        1
+        2
       ]
     },
     {
@@ -593,7 +593,7 @@
     },
     {
       "term": "Cloudflare",
-      "total": 70,
+      "total": 72,
       "weekly": [
         0,
         5,
@@ -617,7 +617,7 @@
         1,
         3,
         0,
-        0
+        2
       ]
     }
   ],
