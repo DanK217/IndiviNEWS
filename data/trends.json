@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-04T10:30:22.017Z",
+  "generatedAt": "2026-12-05T02:45:08.739Z",
   "range": {
     "from": "2026-07-05",
-    "to": "2026-12-04",
-    "days": 152
+    "to": "2026-12-05",
+    "days": 153
   },
   "totals": {
-    "headlines": 3035,
-    "keywords": 3755,
+    "headlines": 3055,
+    "keywords": 3768,
     "perSource": [
       {
         "source": "Hacker News",
-        "count": 755
+        "count": 760
       },
       {
         "source": "はてなブックマーク",
-        "count": 760
+        "count": 765
       },
       {
         "source": "Zenn",
-        "count": 760
+        "count": 765
       },
       {
         "source": "Publickey",
-        "count": 760
+        "count": 765
       }
     ]
   },
@@ -258,10 +258,10 @@
       "week": "2026-W49",
       "label": "11/30",
       "counts": [
-        20,
-        20,
-        20,
-        20
+        25,
+        25,
+        25,
+        25
       ]
     }
   ],
@@ -269,17 +269,17 @@
     {
       "key": "ai",
       "term": "AI",
-      "count": 630
+      "count": 636
     },
     {
       "key": "claude",
       "term": "Claude",
-      "count": 181
+      "count": 182
     },
     {
       "key": "aws",
       "term": "AWS",
-      "count": 145
+      "count": 150
     },
     {
       "key": "code",
@@ -289,22 +289,22 @@
     {
       "key": "google",
       "term": "Google",
-      "count": 137
+      "count": 138
     },
     {
       "key": "cloud",
       "term": "Cloud",
-      "count": 84
+      "count": 85
     },
     {
       "key": "github",
       "term": "GitHub",
-      "count": 81
+      "count": 82
     },
     {
       "key": "cloudflare",
       "term": "Cloudflare",
-      "count": 71
+      "count": 73
     },
     {
       "key": "llm",
@@ -359,17 +359,17 @@
     {
       "key": "postgresql",
       "term": "PostgreSQL",
-      "count": 48
-    },
-    {
-      "key": "typescript",
-      "term": "TypeScript",
-      "count": 45
+      "count": 49
     },
     {
       "key": "openai",
       "term": "OpenAI",
-      "count": 42
+      "count": 47
+    },
+    {
+      "key": "typescript",
+      "term": "TypeScript",
+      "count": 46
     },
     {
       "key": "mac",
@@ -390,7 +390,7 @@
   "keywordTrend": [
     {
       "term": "AI",
-      "total": 630,
+      "total": 636,
       "weekly": [
         1,
         21,
@@ -414,12 +414,12 @@
         26,
         42,
         31,
-        20
+        26
       ]
     },
     {
       "term": "Claude",
-      "total": 181,
+      "total": 182,
       "weekly": [
         0,
         14,
@@ -443,12 +443,12 @@
         3,
         9,
         9,
-        2
+        3
       ]
     },
     {
       "term": "AWS",
-      "total": 145,
+      "total": 150,
       "weekly": [
         0,
         2,
@@ -472,7 +472,7 @@
         12,
         5,
         7,
-        13
+        18
       ]
     },
     {
@@ -506,7 +506,7 @@
     },
     {
       "term": "Google",
-      "total": 137,
+      "total": 138,
       "weekly": [
         2,
         1,
@@ -530,12 +530,12 @@
         7,
         4,
         2,
-        3
+        4
       ]
     },
     {
       "term": "Cloud",
-      "total": 84,
+      "total": 85,
       "weekly": [
         0,
         1,
@@ -559,12 +559,12 @@
         1,
         0,
         0,
-        2
+        3
       ]
     },
     {
       "term": "GitHub",
-      "total": 81,
+      "total": 82,
       "weekly": [
         0,
         6,
@@ -588,12 +588,12 @@
         3,
         4,
         4,
-        0
+        1
       ]
     },
     {
       "term": "Cloudflare",
-      "total": 71,
+      "total": 73,
       "weekly": [
         0,
         5,
@@ -617,7 +617,7 @@
         1,
         3,
         0,
-        1
+        3
       ]
     }
   ],
