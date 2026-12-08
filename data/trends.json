@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-07T02:14:21.179Z",
+  "generatedAt": "2026-12-08T06:58:36.528Z",
   "range": {
     "from": "2026-07-05",
-    "to": "2026-12-07",
-    "days": 155
+    "to": "2026-12-08",
+    "days": 156
   },
   "totals": {
-    "headlines": 3095,
-    "keywords": 3803,
+    "headlines": 3115,
+    "keywords": 3833,
     "perSource": [
       {
         "source": "Hacker News",
-        "count": 770
+        "count": 775
       },
       {
         "source": "はてなブックマーク",
-        "count": 775
+        "count": 780
       },
       {
         "source": "Zenn",
-        "count": 775
+        "count": 780
       },
       {
         "source": "Publickey",
-        "count": 775
+        "count": 780
       }
     ]
   },
@@ -268,10 +268,10 @@
       "week": "2026-W50",
       "label": "12/7",
       "counts": [
-        5,
-        5,
-        5,
-        5
+        10,
+        10,
+        10,
+        10
       ]
     }
   ],
@@ -279,7 +279,7 @@
     {
       "key": "ai",
       "term": "AI",
-      "count": 646
+      "count": 650
     },
     {
       "key": "claude",
@@ -289,7 +289,7 @@
     {
       "key": "aws",
       "term": "AWS",
-      "count": 160
+      "count": 161
     },
     {
       "key": "code",
@@ -317,29 +317,29 @@
       "count": 73
     },
     {
+      "key": "rust",
+      "term": "Rust",
+      "count": 73
+    },
+    {
+      "key": "javascript",
+      "term": "JavaScript",
+      "count": 71
+    },
+    {
       "key": "llm",
       "term": "LLM",
       "count": 71
     },
     {
-      "key": "rust",
-      "term": "Rust",
-      "count": 71
-    },
-    {
-      "key": "javascript",
-      "term": "JavaScript",
-      "count": 70
-    },
-    {
       "key": "windows",
       "term": "Windows",
-      "count": 65
+      "count": 67
     },
     {
       "key": "web",
       "term": "Web",
-      "count": 64
+      "count": 65
     },
     {
       "key": "microsoft",
@@ -349,7 +349,7 @@
     {
       "key": "linux",
       "term": "Linux",
-      "count": 59
+      "count": 60
     },
     {
       "key": "agent",
@@ -357,19 +357,19 @@
       "count": 57
     },
     {
+      "key": "openai",
+      "term": "OpenAI",
+      "count": 55
+    },
+    {
       "key": "mcp",
       "term": "MCP",
       "count": 54
     },
     {
-      "key": "openai",
-      "term": "OpenAI",
-      "count": 54
-    },
-    {
       "key": "postgresql",
       "term": "PostgreSQL",
-      "count": 51
+      "count": 52
     },
     {
       "key": "database",
@@ -379,12 +379,12 @@
     {
       "key": "typescript",
       "term": "TypeScript",
-      "count": 46
+      "count": 47
     },
     {
       "key": "mac",
       "term": "Mac",
-      "count": 42
+      "count": 43
     },
     {
       "key": "anthropic",
@@ -400,7 +400,7 @@
   "keywordTrend": [
     {
       "term": "AI",
-      "total": 646,
+      "total": 650,
       "weekly": [
         1,
         21,
@@ -425,7 +425,7 @@
         42,
         31,
         31,
-        5
+        9
       ]
     },
     {
@@ -460,7 +460,7 @@
     },
     {
       "term": "AWS",
-      "total": 160,
+      "total": 161,
       "weekly": [
         0,
         2,
@@ -485,7 +485,7 @@
         5,
         7,
         23,
-        5
+        6
       ]
     },
     {
