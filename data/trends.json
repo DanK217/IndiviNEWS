@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-08T06:58:36.528Z",
+  "generatedAt": "2026-12-09T05:18:09.512Z",
   "range": {
     "from": "2026-07-05",
-    "to": "2026-12-08",
-    "days": 156
+    "to": "2026-12-09",
+    "days": 157
   },
   "totals": {
-    "headlines": 3115,
-    "keywords": 3833,
+    "headlines": 3135,
+    "keywords": 3846,
     "perSource": [
       {
         "source": "Hacker News",
-        "count": 775
+        "count": 780
       },
       {
         "source": "はてなブックマーク",
-        "count": 780
+        "count": 785
       },
       {
         "source": "Zenn",
-        "count": 780
+        "count": 785
       },
       {
         "source": "Publickey",
-        "count": 780
+        "count": 785
       }
     ]
   },
@@ -268,10 +268,10 @@
       "week": "2026-W50",
       "label": "12/7",
       "counts": [
-        10,
-        10,
-        10,
-        10
+        15,
+        15,
+        15,
+        15
       ]
     }
   ],
@@ -279,22 +279,22 @@
     {
       "key": "ai",
       "term": "AI",
-      "count": 650
+      "count": 654
     },
     {
       "key": "claude",
       "term": "Claude",
-      "count": 188
+      "count": 190
     },
     {
       "key": "aws",
       "term": "AWS",
-      "count": 161
+      "count": 162
     },
     {
       "key": "code",
       "term": "Code",
-      "count": 141
+      "count": 142
     },
     {
       "key": "google",
@@ -314,32 +314,32 @@
     {
       "key": "cloudflare",
       "term": "Cloudflare",
-      "count": 73
+      "count": 74
     },
     {
       "key": "rust",
       "term": "Rust",
-      "count": 73
+      "count": 74
     },
     {
       "key": "javascript",
       "term": "JavaScript",
-      "count": 71
+      "count": 72
     },
     {
       "key": "llm",
       "term": "LLM",
-      "count": 71
+      "count": 72
     },
     {
       "key": "windows",
       "term": "Windows",
-      "count": 67
+      "count": 68
     },
     {
       "key": "web",
       "term": "Web",
-      "count": 65
+      "count": 67
     },
     {
       "key": "microsoft",
@@ -359,17 +359,17 @@
     {
       "key": "openai",
       "term": "OpenAI",
-      "count": 55
+      "count": 56
     },
     {
       "key": "mcp",
       "term": "MCP",
-      "count": 54
+      "count": 55
     },
     {
       "key": "postgresql",
       "term": "PostgreSQL",
-      "count": 52
+      "count": 54
     },
     {
       "key": "database",
@@ -379,12 +379,12 @@
     {
       "key": "typescript",
       "term": "TypeScript",
-      "count": 47
+      "count": 48
     },
     {
       "key": "mac",
       "term": "Mac",
-      "count": 43
+      "count": 44
     },
     {
       "key": "anthropic",
@@ -400,7 +400,7 @@
   "keywordTrend": [
     {
       "term": "AI",
-      "total": 650,
+      "total": 654,
       "weekly": [
         1,
         21,
@@ -425,12 +425,12 @@
         42,
         31,
         31,
-        9
+        13
       ]
     },
     {
       "term": "Claude",
-      "total": 188,
+      "total": 190,
       "weekly": [
         0,
         14,
@@ -455,12 +455,12 @@
         9,
         9,
         5,
-        4
+        6
       ]
     },
     {
       "term": "AWS",
-      "total": 161,
+      "total": 162,
       "weekly": [
         0,
         2,
@@ -485,12 +485,12 @@
         5,
         7,
         23,
-        6
+        7
       ]
     },
     {
       "term": "Code",
-      "total": 141,
+      "total": 142,
       "weekly": [
         0,
         11,
@@ -515,7 +515,7 @@
         8,
         7,
         1,
-        2
+        3
       ]
     },
     {
@@ -610,7 +610,7 @@
     },
     {
       "term": "Cloudflare",
-      "total": 73,
+      "total": 74,
       "weekly": [
         0,
         5,
@@ -635,7 +635,7 @@
         3,
         0,
         3,
-        0
+        1
       ]
     }
   ],
