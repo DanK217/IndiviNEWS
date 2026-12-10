@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-09T05:18:09.512Z",
+  "generatedAt": "2026-12-10T09:11:07.517Z",
   "range": {
     "from": "2026-07-05",
-    "to": "2026-12-09",
-    "days": 157
+    "to": "2026-12-10",
+    "days": 158
   },
   "totals": {
-    "headlines": 3135,
-    "keywords": 3846,
+    "headlines": 3155,
+    "keywords": 3864,
     "perSource": [
       {
         "source": "Hacker News",
-        "count": 780
+        "count": 785
       },
       {
         "source": "はてなブックマーク",
-        "count": 785
+        "count": 790
       },
       {
         "source": "Zenn",
-        "count": 785
+        "count": 790
       },
       {
         "source": "Publickey",
-        "count": 785
+        "count": 790
       }
     ]
   },
@@ -268,10 +268,10 @@
       "week": "2026-W50",
       "label": "12/7",
       "counts": [
-        15,
-        15,
-        15,
-        15
+        20,
+        20,
+        20,
+        20
       ]
     }
   ],
@@ -279,7 +279,7 @@
     {
       "key": "ai",
       "term": "AI",
-      "count": 654
+      "count": 661
     },
     {
       "key": "claude",
@@ -289,7 +289,7 @@
     {
       "key": "aws",
       "term": "AWS",
-      "count": 162
+      "count": 163
     },
     {
       "key": "code",
@@ -334,7 +334,7 @@
     {
       "key": "windows",
       "term": "Windows",
-      "count": 68
+      "count": 69
     },
     {
       "key": "web",
@@ -354,12 +354,12 @@
     {
       "key": "agent",
       "term": "Agent",
-      "count": 57
+      "count": 58
     },
     {
       "key": "openai",
       "term": "OpenAI",
-      "count": 56
+      "count": 57
     },
     {
       "key": "mcp",
@@ -369,7 +369,7 @@
     {
       "key": "postgresql",
       "term": "PostgreSQL",
-      "count": 54
+      "count": 55
     },
     {
       "key": "database",
@@ -384,7 +384,7 @@
     {
       "key": "mac",
       "term": "Mac",
-      "count": 44
+      "count": 45
     },
     {
       "key": "anthropic",
@@ -400,7 +400,7 @@
   "keywordTrend": [
     {
       "term": "AI",
-      "total": 654,
+      "total": 661,
       "weekly": [
         1,
         21,
@@ -425,7 +425,7 @@
         42,
         31,
         31,
-        13
+        20
       ]
     },
     {
@@ -460,7 +460,7 @@
     },
     {
       "term": "AWS",
-      "total": 162,
+      "total": 163,
       "weekly": [
         0,
         2,
@@ -485,7 +485,7 @@
         5,
         7,
         23,
-        7
+        8
       ]
     },
     {
