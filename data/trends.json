@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-10T09:11:07.517Z",
+  "generatedAt": "2026-12-11T10:46:08.783Z",
   "range": {
     "from": "2026-07-05",
-    "to": "2026-12-10",
-    "days": 158
+    "to": "2026-12-11",
+    "days": 159
   },
   "totals": {
-    "headlines": 3155,
-    "keywords": 3864,
+    "headlines": 3175,
+    "keywords": 3878,
     "perSource": [
       {
         "source": "Hacker News",
-        "count": 785
+        "count": 790
       },
       {
         "source": "はてなブックマーク",
-        "count": 790
+        "count": 795
       },
       {
         "source": "Zenn",
-        "count": 790
+        "count": 795
       },
       {
         "source": "Publickey",
-        "count": 790
+        "count": 795
       }
     ]
   },
@@ -268,10 +268,10 @@
       "week": "2026-W50",
       "label": "12/7",
       "counts": [
-        20,
-        20,
-        20,
-        20
+        25,
+        25,
+        25,
+        25
       ]
     }
   ],
@@ -279,12 +279,12 @@
     {
       "key": "ai",
       "term": "AI",
-      "count": 661
+      "count": 666
     },
     {
       "key": "claude",
       "term": "Claude",
-      "count": 190
+      "count": 191
     },
     {
       "key": "aws",
@@ -334,7 +334,7 @@
     {
       "key": "windows",
       "term": "Windows",
-      "count": 69
+      "count": 70
     },
     {
       "key": "web",
@@ -359,16 +359,16 @@
     {
       "key": "openai",
       "term": "OpenAI",
-      "count": 57
-    },
-    {
-      "key": "mcp",
-      "term": "MCP",
-      "count": 55
+      "count": 58
     },
     {
       "key": "postgresql",
       "term": "PostgreSQL",
+      "count": 56
+    },
+    {
+      "key": "mcp",
+      "term": "MCP",
       "count": 55
     },
     {
@@ -384,7 +384,7 @@
     {
       "key": "mac",
       "term": "Mac",
-      "count": 45
+      "count": 46
     },
     {
       "key": "anthropic",
@@ -400,7 +400,7 @@
   "keywordTrend": [
     {
       "term": "AI",
-      "total": 661,
+      "total": 666,
       "weekly": [
         1,
         21,
@@ -425,12 +425,12 @@
         42,
         31,
         31,
-        20
+        25
       ]
     },
     {
       "term": "Claude",
-      "total": 190,
+      "total": 191,
       "weekly": [
         0,
         14,
@@ -455,7 +455,7 @@
         9,
         9,
         5,
-        6
+        7
       ]
     },
     {
