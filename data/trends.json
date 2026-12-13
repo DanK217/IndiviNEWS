@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-12T10:52:43.579Z",
+  "generatedAt": "2026-12-13T08:58:50.299Z",
   "range": {
     "from": "2026-07-05",
-    "to": "2026-12-12",
-    "days": 160
+    "to": "2026-12-13",
+    "days": 161
   },
   "totals": {
-    "headlines": 3195,
-    "keywords": 3895,
+    "headlines": 3215,
+    "keywords": 3916,
     "perSource": [
       {
         "source": "Hacker News",
-        "count": 795
+        "count": 800
       },
       {
         "source": "はてなブックマーク",
-        "count": 800
+        "count": 805
       },
       {
         "source": "Zenn",
-        "count": 800
+        "count": 805
       },
       {
         "source": "Publickey",
-        "count": 800
+        "count": 805
       }
     ]
   },
@@ -268,10 +268,10 @@
       "week": "2026-W50",
       "label": "12/7",
       "counts": [
-        30,
-        30,
-        30,
-        30
+        35,
+        35,
+        35,
+        35
       ]
     }
   ],
@@ -279,7 +279,7 @@
     {
       "key": "ai",
       "term": "AI",
-      "count": 669
+      "count": 673
     },
     {
       "key": "claude",
@@ -299,7 +299,7 @@
     {
       "key": "google",
       "term": "Google",
-      "count": 140
+      "count": 141
     },
     {
       "key": "cloud",
@@ -309,7 +309,7 @@
     {
       "key": "github",
       "term": "GitHub",
-      "count": 83
+      "count": 84
     },
     {
       "key": "cloudflare",
@@ -334,7 +334,7 @@
     {
       "key": "windows",
       "term": "Windows",
-      "count": 71
+      "count": 72
     },
     {
       "key": "web",
@@ -354,7 +354,7 @@
     {
       "key": "openai",
       "term": "OpenAI",
-      "count": 59
+      "count": 60
     },
     {
       "key": "agent",
@@ -364,7 +364,7 @@
     {
       "key": "postgresql",
       "term": "PostgreSQL",
-      "count": 57
+      "count": 58
     },
     {
       "key": "mcp",
@@ -377,14 +377,14 @@
       "count": 50
     },
     {
-      "key": "typescript",
-      "term": "TypeScript",
+      "key": "mac",
+      "term": "Mac",
       "count": 48
     },
     {
-      "key": "mac",
-      "term": "Mac",
-      "count": 47
+      "key": "typescript",
+      "term": "TypeScript",
+      "count": 48
     },
     {
       "key": "anthropic",
@@ -400,7 +400,7 @@
   "keywordTrend": [
     {
       "term": "AI",
-      "total": 669,
+      "total": 673,
       "weekly": [
         1,
         21,
@@ -425,7 +425,7 @@
         42,
         31,
         31,
-        28
+        32
       ]
     },
     {
@@ -520,7 +520,7 @@
     },
     {
       "term": "Google",
-      "total": 140,
+      "total": 141,
       "weekly": [
         2,
         1,
@@ -545,7 +545,7 @@
         4,
         2,
         5,
-        1
+        2
       ]
     },
     {
@@ -580,7 +580,7 @@
     },
     {
       "term": "GitHub",
-      "total": 83,
+      "total": 84,
       "weekly": [
         0,
         6,
@@ -605,7 +605,7 @@
         4,
         4,
         1,
-        1
+        2
       ]
     },
     {
