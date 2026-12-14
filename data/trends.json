@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-13T08:58:50.299Z",
+  "generatedAt": "2026-12-14T09:20:28.573Z",
   "range": {
     "from": "2026-07-05",
-    "to": "2026-12-13",
-    "days": 161
+    "to": "2026-12-14",
+    "days": 162
   },
   "totals": {
-    "headlines": 3215,
-    "keywords": 3916,
+    "headlines": 3235,
+    "keywords": 3935,
     "perSource": [
       {
         "source": "Hacker News",
-        "count": 800
+        "count": 805
       },
       {
         "source": "はてなブックマーク",
-        "count": 805
+        "count": 810
       },
       {
         "source": "Zenn",
-        "count": 805
+        "count": 810
       },
       {
         "source": "Publickey",
-        "count": 805
+        "count": 810
       }
     ]
   },
@@ -273,13 +273,23 @@
         35,
         35
       ]
+    },
+    {
+      "week": "2026-W51",
+      "label": "12/14",
+      "counts": [
+        5,
+        5,
+        5,
+        5
+      ]
     }
   ],
   "keywordTotal": [
     {
       "key": "ai",
       "term": "AI",
-      "count": 673
+      "count": 676
     },
     {
       "key": "claude",
@@ -322,13 +332,13 @@
       "count": 74
     },
     {
-      "key": "javascript",
-      "term": "JavaScript",
-      "count": 72
-    },
-    {
       "key": "llm",
       "term": "LLM",
+      "count": 73
+    },
+    {
+      "key": "javascript",
+      "term": "JavaScript",
       "count": 72
     },
     {
@@ -349,21 +359,21 @@
     {
       "key": "linux",
       "term": "Linux",
-      "count": 60
+      "count": 61
     },
     {
       "key": "openai",
       "term": "OpenAI",
-      "count": 60
-    },
-    {
-      "key": "agent",
-      "term": "Agent",
-      "count": 58
+      "count": 61
     },
     {
       "key": "postgresql",
       "term": "PostgreSQL",
+      "count": 59
+    },
+    {
+      "key": "agent",
+      "term": "Agent",
       "count": 58
     },
     {
@@ -400,7 +410,7 @@
   "keywordTrend": [
     {
       "term": "AI",
-      "total": 673,
+      "total": 676,
       "weekly": [
         1,
         21,
@@ -425,7 +435,8 @@
         42,
         31,
         31,
-        32
+        32,
+        3
       ]
     },
     {
@@ -455,7 +466,8 @@
         9,
         9,
         5,
-        8
+        8,
+        0
       ]
     },
     {
@@ -485,7 +497,8 @@
         5,
         7,
         23,
-        8
+        8,
+        0
       ]
     },
     {
@@ -515,7 +528,8 @@
         8,
         7,
         1,
-        4
+        4,
+        0
       ]
     },
     {
@@ -545,7 +559,8 @@
         4,
         2,
         5,
-        2
+        2,
+        0
       ]
     },
     {
@@ -575,7 +590,8 @@
         0,
         0,
         4,
-        1
+        1,
+        0
       ]
     },
     {
@@ -605,7 +621,8 @@
         4,
         4,
         1,
-        2
+        2,
+        0
       ]
     },
     {
@@ -635,7 +652,8 @@
         3,
         0,
         3,
-        1
+        1,
+        0
       ]
     }
   ],
@@ -663,7 +681,8 @@
     "11/16",
     "11/23",
     "11/30",
-    "12/7"
+    "12/7",
+    "12/14"
   ],
   "longevity": [
     {
