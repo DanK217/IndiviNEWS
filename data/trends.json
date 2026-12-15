@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-14T09:20:28.573Z",
+  "generatedAt": "2026-12-15T15:14:58.379Z",
   "range": {
     "from": "2026-07-05",
-    "to": "2026-12-14",
-    "days": 162
+    "to": "2026-12-16",
+    "days": 163
   },
   "totals": {
-    "headlines": 3235,
-    "keywords": 3935,
+    "headlines": 3255,
+    "keywords": 3959,
     "perSource": [
       {
         "source": "Hacker News",
-        "count": 805
+        "count": 810
       },
       {
         "source": "はてなブックマーク",
-        "count": 810
+        "count": 815
       },
       {
         "source": "Zenn",
-        "count": 810
+        "count": 815
       },
       {
         "source": "Publickey",
-        "count": 810
+        "count": 815
       }
     ]
   },
@@ -278,10 +278,10 @@
       "week": "2026-W51",
       "label": "12/14",
       "counts": [
-        5,
-        5,
-        5,
-        5
+        10,
+        10,
+        10,
+        10
       ]
     }
   ],
@@ -289,7 +289,7 @@
     {
       "key": "ai",
       "term": "AI",
-      "count": 676
+      "count": 678
     },
     {
       "key": "claude",
@@ -299,22 +299,22 @@
     {
       "key": "aws",
       "term": "AWS",
-      "count": 163
+      "count": 164
     },
     {
       "key": "code",
       "term": "Code",
-      "count": 143
+      "count": 144
     },
     {
       "key": "google",
       "term": "Google",
-      "count": 141
+      "count": 143
     },
     {
       "key": "cloud",
       "term": "Cloud",
-      "count": 87
+      "count": 88
     },
     {
       "key": "github",
@@ -349,7 +349,7 @@
     {
       "key": "web",
       "term": "Web",
-      "count": 67
+      "count": 68
     },
     {
       "key": "microsoft",
@@ -410,7 +410,7 @@
   "keywordTrend": [
     {
       "term": "AI",
-      "total": 676,
+      "total": 678,
       "weekly": [
         1,
         21,
@@ -436,7 +436,7 @@
         31,
         31,
         32,
-        3
+        5
       ]
     },
     {
@@ -472,7 +472,7 @@
     },
     {
       "term": "AWS",
-      "total": 163,
+      "total": 164,
       "weekly": [
         0,
         2,
@@ -498,12 +498,12 @@
         7,
         23,
         8,
-        0
+        1
       ]
     },
     {
       "term": "Code",
-      "total": 143,
+      "total": 144,
       "weekly": [
         0,
         11,
@@ -529,12 +529,12 @@
         7,
         1,
         4,
-        0
+        1
       ]
     },
     {
       "term": "Google",
-      "total": 141,
+      "total": 143,
       "weekly": [
         2,
         1,
@@ -560,12 +560,12 @@
         2,
         5,
         2,
-        0
+        2
       ]
     },
     {
       "term": "Cloud",
-      "total": 87,
+      "total": 88,
       "weekly": [
         0,
         1,
@@ -591,7 +591,7 @@
         0,
         4,
         1,
-        0
+        1
       ]
     },
     {
