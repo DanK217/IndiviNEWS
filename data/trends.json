@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T15:14:58.379Z",
+  "generatedAt": "2026-12-16T09:25:10.211Z",
   "range": {
     "from": "2026-07-05",
     "to": "2026-12-16",
@@ -7,7 +7,7 @@
   },
   "totals": {
     "headlines": 3255,
-    "keywords": 3959,
+    "keywords": 3951,
     "perSource": [
       {
         "source": "Hacker News",
@@ -289,12 +289,12 @@
     {
       "key": "ai",
       "term": "AI",
-      "count": 678
+      "count": 681
     },
     {
       "key": "claude",
       "term": "Claude",
-      "count": 192
+      "count": 193
     },
     {
       "key": "aws",
@@ -327,14 +327,14 @@
       "count": 74
     },
     {
-      "key": "rust",
-      "term": "Rust",
+      "key": "llm",
+      "term": "LLM",
       "count": 74
     },
     {
-      "key": "llm",
-      "term": "LLM",
-      "count": 73
+      "key": "rust",
+      "term": "Rust",
+      "count": 74
     },
     {
       "key": "javascript",
@@ -359,7 +359,7 @@
     {
       "key": "linux",
       "term": "Linux",
-      "count": 61
+      "count": 62
     },
     {
       "key": "openai",
@@ -410,7 +410,7 @@
   "keywordTrend": [
     {
       "term": "AI",
-      "total": 678,
+      "total": 681,
       "weekly": [
         1,
         21,
@@ -436,12 +436,12 @@
         31,
         31,
         32,
-        5
+        8
       ]
     },
     {
       "term": "Claude",
-      "total": 192,
+      "total": 193,
       "weekly": [
         0,
         14,
@@ -467,7 +467,7 @@
         9,
         5,
         8,
-        0
+        1
       ]
     },
     {
