@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-17T01:41:59.348Z",
+  "generatedAt": "2026-12-18T00:11:33.492Z",
   "range": {
     "from": "2026-07-05",
-    "to": "2026-12-17",
-    "days": 164
+    "to": "2026-12-18",
+    "days": 165
   },
   "totals": {
-    "headlines": 3275,
-    "keywords": 3963,
+    "headlines": 3295,
+    "keywords": 3984,
     "perSource": [
       {
         "source": "Hacker News",
-        "count": 815
+        "count": 820
       },
       {
         "source": "はてなブックマーク",
-        "count": 820
+        "count": 825
       },
       {
         "source": "Zenn",
-        "count": 820
+        "count": 825
       },
       {
         "source": "Publickey",
-        "count": 820
+        "count": 825
       }
     ]
   },
@@ -278,10 +278,10 @@
       "week": "2026-W51",
       "label": "12/14",
       "counts": [
-        15,
-        15,
-        15,
-        15
+        20,
+        20,
+        20,
+        20
       ]
     }
   ],
@@ -289,12 +289,12 @@
     {
       "key": "ai",
       "term": "AI",
-      "count": 682
+      "count": 683
     },
     {
       "key": "claude",
       "term": "Claude",
-      "count": 195
+      "count": 196
     },
     {
       "key": "aws",
@@ -319,22 +319,22 @@
     {
       "key": "github",
       "term": "GitHub",
-      "count": 85
+      "count": 86
+    },
+    {
+      "key": "cloudflare",
+      "term": "Cloudflare",
+      "count": 76
+    },
+    {
+      "key": "llm",
+      "term": "LLM",
+      "count": 75
     },
     {
       "key": "rust",
       "term": "Rust",
       "count": 75
-    },
-    {
-      "key": "cloudflare",
-      "term": "Cloudflare",
-      "count": 74
-    },
-    {
-      "key": "llm",
-      "term": "LLM",
-      "count": 74
     },
     {
       "key": "javascript",
@@ -349,16 +349,16 @@
     {
       "key": "web",
       "term": "Web",
-      "count": 69
-    },
-    {
-      "key": "linux",
-      "term": "Linux",
-      "count": 63
+      "count": 70
     },
     {
       "key": "microsoft",
       "term": "Microsoft",
+      "count": 64
+    },
+    {
+      "key": "linux",
+      "term": "Linux",
       "count": 63
     },
     {
@@ -379,7 +379,7 @@
     {
       "key": "mcp",
       "term": "MCP",
-      "count": 55
+      "count": 56
     },
     {
       "key": "database",
@@ -410,7 +410,7 @@
   "keywordTrend": [
     {
       "term": "AI",
-      "total": 682,
+      "total": 683,
       "weekly": [
         1,
         21,
@@ -436,12 +436,12 @@
         31,
         31,
         32,
-        9
+        10
       ]
     },
     {
       "term": "Claude",
-      "total": 195,
+      "total": 196,
       "weekly": [
         0,
         14,
@@ -467,7 +467,7 @@
         9,
         5,
         8,
-        3
+        4
       ]
     },
     {
@@ -596,7 +596,7 @@
     },
     {
       "term": "GitHub",
-      "total": 85,
+      "total": 86,
       "weekly": [
         0,
         6,
@@ -622,38 +622,38 @@
         4,
         1,
         2,
-        1
+        2
       ]
     },
     {
-      "term": "Rust",
-      "total": 75,
+      "term": "Cloudflare",
+      "total": 76,
       "weekly": [
-        1,
-        4,
-        4,
-        4,
         0,
-        6,
-        3,
-        2,
-        10,
-        1,
-        1,
-        4,
-        1,
-        1,
-        2,
-        1,
-        6,
         5,
-        8,
-        4,
-        1,
         1,
         0,
+        0,
+        3,
         4,
-        1
+        3,
+        1,
+        1,
+        1,
+        1,
+        6,
+        9,
+        10,
+        6,
+        9,
+        5,
+        1,
+        1,
+        3,
+        0,
+        3,
+        1,
+        2
       ]
     }
   ],
