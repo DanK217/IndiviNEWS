@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-18T00:11:33.492Z",
+  "generatedAt": "2026-12-19T00:05:32.781Z",
   "range": {
     "from": "2026-07-05",
-    "to": "2026-12-18",
-    "days": 165
+    "to": "2026-12-19",
+    "days": 166
   },
   "totals": {
-    "headlines": 3295,
-    "keywords": 3984,
+    "headlines": 3315,
+    "keywords": 4000,
     "perSource": [
       {
         "source": "Hacker News",
-        "count": 820
+        "count": 825
       },
       {
         "source": "はてなブックマーク",
-        "count": 825
+        "count": 830
       },
       {
         "source": "Zenn",
-        "count": 825
+        "count": 830
       },
       {
         "source": "Publickey",
-        "count": 825
+        "count": 830
       }
     ]
   },
@@ -278,10 +278,10 @@
       "week": "2026-W51",
       "label": "12/14",
       "counts": [
-        20,
-        20,
-        20,
-        20
+        25,
+        25,
+        25,
+        25
       ]
     }
   ],
@@ -289,7 +289,7 @@
     {
       "key": "ai",
       "term": "AI",
-      "count": 683
+      "count": 684
     },
     {
       "key": "claude",
@@ -319,7 +319,7 @@
     {
       "key": "github",
       "term": "GitHub",
-      "count": 86
+      "count": 89
     },
     {
       "key": "cloudflare",
@@ -327,13 +327,13 @@
       "count": 76
     },
     {
-      "key": "llm",
-      "term": "LLM",
-      "count": 75
-    },
-    {
       "key": "rust",
       "term": "Rust",
+      "count": 76
+    },
+    {
+      "key": "llm",
+      "term": "LLM",
       "count": 75
     },
     {
@@ -349,17 +349,17 @@
     {
       "key": "web",
       "term": "Web",
-      "count": 70
+      "count": 71
+    },
+    {
+      "key": "linux",
+      "term": "Linux",
+      "count": 64
     },
     {
       "key": "microsoft",
       "term": "Microsoft",
       "count": 64
-    },
-    {
-      "key": "linux",
-      "term": "Linux",
-      "count": 63
     },
     {
       "key": "openai",
@@ -399,7 +399,7 @@
     {
       "key": "anthropic",
       "term": "Anthropic",
-      "count": 39
+      "count": 40
     },
     {
       "key": "apple",
@@ -410,7 +410,7 @@
   "keywordTrend": [
     {
       "term": "AI",
-      "total": 683,
+      "total": 684,
       "weekly": [
         1,
         21,
@@ -436,7 +436,7 @@
         31,
         31,
         32,
-        10
+        11
       ]
     },
     {
@@ -596,7 +596,7 @@
     },
     {
       "term": "GitHub",
-      "total": 86,
+      "total": 89,
       "weekly": [
         0,
         6,
@@ -622,7 +622,7 @@
         4,
         1,
         2,
-        2
+        5
       ]
     },
     {
