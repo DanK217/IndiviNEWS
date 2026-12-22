@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-21T00:11:10.092Z",
+  "generatedAt": "2026-12-22T02:32:18.093Z",
   "range": {
     "from": "2026-07-05",
-    "to": "2026-12-21",
-    "days": 168
+    "to": "2026-12-22",
+    "days": 169
   },
   "totals": {
-    "headlines": 3355,
-    "keywords": 4046,
+    "headlines": 3375,
+    "keywords": 4053,
     "perSource": [
       {
         "source": "Hacker News",
-        "count": 835
+        "count": 840
       },
       {
         "source": "はてなブックマーク",
-        "count": 840
+        "count": 845
       },
       {
         "source": "Zenn",
-        "count": 840
+        "count": 845
       },
       {
         "source": "Publickey",
-        "count": 840
+        "count": 845
       }
     ]
   },
@@ -288,10 +288,10 @@
       "week": "2026-W52",
       "label": "12/21",
       "counts": [
-        5,
-        5,
-        5,
-        5
+        10,
+        10,
+        10,
+        10
       ]
     }
   ],
@@ -299,12 +299,12 @@
     {
       "key": "ai",
       "term": "AI",
-      "count": 690
+      "count": 692
     },
     {
       "key": "claude",
       "term": "Claude",
-      "count": 198
+      "count": 200
     },
     {
       "key": "aws",
@@ -314,7 +314,7 @@
     {
       "key": "code",
       "term": "Code",
-      "count": 145
+      "count": 146
     },
     {
       "key": "google",
@@ -324,7 +324,7 @@
     {
       "key": "github",
       "term": "GitHub",
-      "count": 91
+      "count": 92
     },
     {
       "key": "cloud",
@@ -332,13 +332,13 @@
       "count": 89
     },
     {
-      "key": "cloudflare",
-      "term": "Cloudflare",
-      "count": 76
-    },
-    {
       "key": "llm",
       "term": "LLM",
+      "count": 77
+    },
+    {
+      "key": "cloudflare",
+      "term": "Cloudflare",
       "count": 76
     },
     {
@@ -349,17 +349,17 @@
     {
       "key": "web",
       "term": "Web",
-      "count": 75
+      "count": 76
+    },
+    {
+      "key": "javascript",
+      "term": "JavaScript",
+      "count": 74
     },
     {
       "key": "windows",
       "term": "Windows",
       "count": 73
-    },
-    {
-      "key": "javascript",
-      "term": "JavaScript",
-      "count": 72
     },
     {
       "key": "linux",
@@ -399,7 +399,7 @@
     {
       "key": "typescript",
       "term": "TypeScript",
-      "count": 49
+      "count": 50
     },
     {
       "key": "mac",
@@ -409,18 +409,18 @@
     {
       "key": "anthropic",
       "term": "Anthropic",
-      "count": 40
+      "count": 41
     },
     {
       "key": "apple",
       "term": "Apple",
-      "count": 39
+      "count": 40
     }
   ],
   "keywordTrend": [
     {
       "term": "AI",
-      "total": 690,
+      "total": 692,
       "weekly": [
         1,
         21,
@@ -447,12 +447,12 @@
         31,
         32,
         12,
-        5
+        7
       ]
     },
     {
       "term": "Claude",
-      "total": 198,
+      "total": 200,
       "weekly": [
         0,
         14,
@@ -479,7 +479,7 @@
         5,
         8,
         5,
-        1
+        3
       ]
     },
     {
@@ -516,7 +516,7 @@
     },
     {
       "term": "Code",
-      "total": 145,
+      "total": 146,
       "weekly": [
         0,
         11,
@@ -543,7 +543,7 @@
         1,
         4,
         1,
-        1
+        2
       ]
     },
     {
@@ -580,7 +580,7 @@
     },
     {
       "term": "GitHub",
-      "total": 91,
+      "total": 92,
       "weekly": [
         0,
         6,
@@ -607,7 +607,7 @@
         1,
         2,
         6,
-        1
+        2
       ]
     },
     {
@@ -643,35 +643,35 @@
       ]
     },
     {
-      "term": "Cloudflare",
-      "total": 76,
+      "term": "LLM",
+      "total": 77,
       "weekly": [
         0,
-        5,
+        1,
+        4,
         1,
         0,
-        0,
-        3,
+        4,
+        4,
+        6,
         4,
         3,
-        1,
-        1,
-        1,
-        1,
-        6,
-        9,
-        10,
-        6,
-        9,
+        2,
+        8,
+        4,
+        7,
+        2,
         5,
         1,
-        1,
         3,
-        0,
-        3,
-        1,
         2,
-        0
+        2,
+        3,
+        2,
+        3,
+        1,
+        4,
+        1
       ]
     }
   ],
