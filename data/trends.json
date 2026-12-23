@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-22T02:32:18.093Z",
+  "generatedAt": "2026-12-23T01:00:58.542Z",
   "range": {
     "from": "2026-07-05",
-    "to": "2026-12-22",
-    "days": 169
+    "to": "2026-12-23",
+    "days": 170
   },
   "totals": {
-    "headlines": 3375,
-    "keywords": 4053,
+    "headlines": 3395,
+    "keywords": 4071,
     "perSource": [
       {
         "source": "Hacker News",
-        "count": 840
+        "count": 845
       },
       {
         "source": "はてなブックマーク",
-        "count": 845
+        "count": 850
       },
       {
         "source": "Zenn",
-        "count": 845
+        "count": 850
       },
       {
         "source": "Publickey",
-        "count": 845
+        "count": 850
       }
     ]
   },
@@ -288,10 +288,10 @@
       "week": "2026-W52",
       "label": "12/21",
       "counts": [
-        10,
-        10,
-        10,
-        10
+        15,
+        15,
+        15,
+        15
       ]
     }
   ],
@@ -299,17 +299,17 @@
     {
       "key": "ai",
       "term": "AI",
-      "count": 692
+      "count": 697
     },
     {
       "key": "claude",
       "term": "Claude",
-      "count": 200
+      "count": 201
     },
     {
       "key": "aws",
       "term": "AWS",
-      "count": 165
+      "count": 166
     },
     {
       "key": "code",
@@ -342,6 +342,11 @@
       "count": 76
     },
     {
+      "key": "javascript",
+      "term": "JavaScript",
+      "count": 76
+    },
+    {
       "key": "rust",
       "term": "Rust",
       "count": 76
@@ -350,11 +355,6 @@
       "key": "web",
       "term": "Web",
       "count": 76
-    },
-    {
-      "key": "javascript",
-      "term": "JavaScript",
-      "count": 74
     },
     {
       "key": "windows",
@@ -374,7 +374,7 @@
     {
       "key": "openai",
       "term": "OpenAI",
-      "count": 61
+      "count": 62
     },
     {
       "key": "agent",
@@ -392,13 +392,13 @@
       "count": 56
     },
     {
-      "key": "database",
-      "term": "database",
-      "count": 50
-    },
-    {
       "key": "typescript",
       "term": "TypeScript",
+      "count": 51
+    },
+    {
+      "key": "database",
+      "term": "database",
       "count": 50
     },
     {
@@ -409,7 +409,7 @@
     {
       "key": "anthropic",
       "term": "Anthropic",
-      "count": 41
+      "count": 42
     },
     {
       "key": "apple",
@@ -420,7 +420,7 @@
   "keywordTrend": [
     {
       "term": "AI",
-      "total": 692,
+      "total": 697,
       "weekly": [
         1,
         21,
@@ -447,12 +447,12 @@
         31,
         32,
         12,
-        7
+        12
       ]
     },
     {
       "term": "Claude",
-      "total": 200,
+      "total": 201,
       "weekly": [
         0,
         14,
@@ -479,12 +479,12 @@
         5,
         8,
         5,
-        3
+        4
       ]
     },
     {
       "term": "AWS",
-      "total": 165,
+      "total": 166,
       "weekly": [
         0,
         2,
@@ -511,7 +511,7 @@
         23,
         8,
         2,
-        0
+        1
       ]
     },
     {
