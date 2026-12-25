@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-24T01:09:07.524Z",
+  "generatedAt": "2026-12-25T01:04:04.508Z",
   "range": {
     "from": "2026-07-05",
-    "to": "2026-12-24",
-    "days": 171
+    "to": "2026-12-25",
+    "days": 172
   },
   "totals": {
-    "headlines": 3415,
-    "keywords": 4085,
+    "headlines": 3435,
+    "keywords": 4097,
     "perSource": [
       {
         "source": "Hacker News",
-        "count": 850
+        "count": 855
       },
       {
         "source": "はてなブックマーク",
-        "count": 855
+        "count": 860
       },
       {
         "source": "Zenn",
-        "count": 855
+        "count": 860
       },
       {
         "source": "Publickey",
-        "count": 855
+        "count": 860
       }
     ]
   },
@@ -288,10 +288,10 @@
       "week": "2026-W52",
       "label": "12/21",
       "counts": [
-        20,
-        20,
-        20,
-        20
+        25,
+        25,
+        25,
+        25
       ]
     }
   ],
@@ -299,7 +299,7 @@
     {
       "key": "ai",
       "term": "AI",
-      "count": 703
+      "count": 708
     },
     {
       "key": "claude",
@@ -334,6 +334,11 @@
     {
       "key": "javascript",
       "term": "JavaScript",
+      "count": 79
+    },
+    {
+      "key": "llm",
+      "term": "LLM",
       "count": 78
     },
     {
@@ -342,18 +347,13 @@
       "count": 77
     },
     {
-      "key": "llm",
-      "term": "LLM",
+      "key": "web",
+      "term": "Web",
       "count": 77
     },
     {
       "key": "rust",
       "term": "Rust",
-      "count": 76
-    },
-    {
-      "key": "web",
-      "term": "Web",
       "count": 76
     },
     {
@@ -394,7 +394,7 @@
     {
       "key": "typescript",
       "term": "TypeScript",
-      "count": 52
+      "count": 53
     },
     {
       "key": "database",
@@ -420,7 +420,7 @@
   "keywordTrend": [
     {
       "term": "AI",
-      "total": 703,
+      "total": 708,
       "weekly": [
         1,
         21,
@@ -447,7 +447,7 @@
         31,
         32,
         12,
-        18
+        23
       ]
     },
     {
@@ -644,7 +644,7 @@
     },
     {
       "term": "JavaScript",
-      "total": 78,
+      "total": 79,
       "weekly": [
         1,
         5,
@@ -671,7 +671,7 @@
         2,
         2,
         0,
-        6
+        7
       ]
     }
   ],
