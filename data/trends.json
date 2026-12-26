@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-25T01:04:04.508Z",
+  "generatedAt": "2026-12-26T00:53:43.293Z",
   "range": {
     "from": "2026-07-05",
-    "to": "2026-12-25",
-    "days": 172
+    "to": "2026-12-26",
+    "days": 173
   },
   "totals": {
-    "headlines": 3435,
-    "keywords": 4097,
+    "headlines": 3455,
+    "keywords": 4112,
     "perSource": [
       {
         "source": "Hacker News",
-        "count": 855
+        "count": 860
       },
       {
         "source": "はてなブックマーク",
-        "count": 860
+        "count": 865
       },
       {
         "source": "Zenn",
-        "count": 860
+        "count": 865
       },
       {
         "source": "Publickey",
-        "count": 860
+        "count": 865
       }
     ]
   },
@@ -288,10 +288,10 @@
       "week": "2026-W52",
       "label": "12/21",
       "counts": [
-        25,
-        25,
-        25,
-        25
+        30,
+        30,
+        30,
+        30
       ]
     }
   ],
@@ -299,12 +299,12 @@
     {
       "key": "ai",
       "term": "AI",
-      "count": 708
+      "count": 714
     },
     {
       "key": "claude",
       "term": "Claude",
-      "count": 201
+      "count": 202
     },
     {
       "key": "aws",
@@ -334,12 +334,12 @@
     {
       "key": "javascript",
       "term": "JavaScript",
-      "count": 79
+      "count": 80
     },
     {
       "key": "llm",
       "term": "LLM",
-      "count": 78
+      "count": 79
     },
     {
       "key": "cloudflare",
@@ -359,12 +359,12 @@
     {
       "key": "windows",
       "term": "Windows",
-      "count": 73
+      "count": 74
     },
     {
       "key": "linux",
       "term": "Linux",
-      "count": 65
+      "count": 66
     },
     {
       "key": "microsoft",
@@ -394,12 +394,12 @@
     {
       "key": "typescript",
       "term": "TypeScript",
-      "count": 53
+      "count": 54
     },
     {
       "key": "database",
       "term": "database",
-      "count": 50
+      "count": 51
     },
     {
       "key": "mac",
@@ -420,7 +420,7 @@
   "keywordTrend": [
     {
       "term": "AI",
-      "total": 708,
+      "total": 714,
       "weekly": [
         1,
         21,
@@ -447,12 +447,12 @@
         31,
         32,
         12,
-        23
+        29
       ]
     },
     {
       "term": "Claude",
-      "total": 201,
+      "total": 202,
       "weekly": [
         0,
         14,
@@ -479,7 +479,7 @@
         5,
         8,
         5,
-        4
+        5
       ]
     },
     {
@@ -644,7 +644,7 @@
     },
     {
       "term": "JavaScript",
-      "total": 79,
+      "total": 80,
       "weekly": [
         1,
         5,
@@ -671,7 +671,7 @@
         2,
         2,
         0,
-        7
+        8
       ]
     }
   ],
