@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-26T00:53:43.293Z",
+  "generatedAt": "2026-12-27T00:21:10.551Z",
   "range": {
     "from": "2026-07-05",
-    "to": "2026-12-26",
-    "days": 173
+    "to": "2026-12-27",
+    "days": 174
   },
   "totals": {
-    "headlines": 3455,
-    "keywords": 4112,
+    "headlines": 3475,
+    "keywords": 4124,
     "perSource": [
       {
         "source": "Hacker News",
-        "count": 860
+        "count": 865
       },
       {
         "source": "はてなブックマーク",
-        "count": 865
+        "count": 870
       },
       {
         "source": "Zenn",
-        "count": 865
+        "count": 870
       },
       {
         "source": "Publickey",
-        "count": 865
+        "count": 870
       }
     ]
   },
@@ -288,10 +288,10 @@
       "week": "2026-W52",
       "label": "12/21",
       "counts": [
-        30,
-        30,
-        30,
-        30
+        35,
+        35,
+        35,
+        35
       ]
     }
   ],
@@ -299,12 +299,12 @@
     {
       "key": "ai",
       "term": "AI",
-      "count": 714
+      "count": 720
     },
     {
       "key": "claude",
       "term": "Claude",
-      "count": 202
+      "count": 203
     },
     {
       "key": "aws",
@@ -314,7 +314,7 @@
     {
       "key": "google",
       "term": "Google",
-      "count": 147
+      "count": 148
     },
     {
       "key": "code",
@@ -329,12 +329,12 @@
     {
       "key": "cloud",
       "term": "Cloud",
-      "count": 90
+      "count": 91
     },
     {
       "key": "javascript",
       "term": "JavaScript",
-      "count": 80
+      "count": 81
     },
     {
       "key": "llm",
@@ -394,12 +394,12 @@
     {
       "key": "typescript",
       "term": "TypeScript",
-      "count": 54
+      "count": 55
     },
     {
       "key": "database",
       "term": "database",
-      "count": 51
+      "count": 52
     },
     {
       "key": "mac",
@@ -412,15 +412,15 @@
       "count": 42
     },
     {
-      "key": "apple",
-      "term": "Apple",
-      "count": 40
+      "key": "bun",
+      "term": "Bun",
+      "count": 41
     }
   ],
   "keywordTrend": [
     {
       "term": "AI",
-      "total": 714,
+      "total": 720,
       "weekly": [
         1,
         21,
@@ -447,12 +447,12 @@
         31,
         32,
         12,
-        29
+        35
       ]
     },
     {
       "term": "Claude",
-      "total": 202,
+      "total": 203,
       "weekly": [
         0,
         14,
@@ -479,7 +479,7 @@
         5,
         8,
         5,
-        5
+        6
       ]
     },
     {
@@ -516,7 +516,7 @@
     },
     {
       "term": "Google",
-      "total": 147,
+      "total": 148,
       "weekly": [
         2,
         1,
@@ -543,7 +543,7 @@
         5,
         2,
         4,
-        2
+        3
       ]
     },
     {
@@ -612,7 +612,7 @@
     },
     {
       "term": "Cloud",
-      "total": 90,
+      "total": 91,
       "weekly": [
         0,
         1,
@@ -639,12 +639,12 @@
         4,
         1,
         2,
-        1
+        2
       ]
     },
     {
       "term": "JavaScript",
-      "total": 80,
+      "total": 81,
       "weekly": [
         1,
         5,
@@ -671,7 +671,7 @@
         2,
         2,
         0,
-        8
+        9
       ]
     }
   ],
