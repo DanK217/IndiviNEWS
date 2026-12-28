@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-27T00:21:10.551Z",
+  "generatedAt": "2026-12-28T00:33:58.731Z",
   "range": {
     "from": "2026-07-05",
-    "to": "2026-12-27",
-    "days": 174
+    "to": "2026-12-28",
+    "days": 175
   },
   "totals": {
-    "headlines": 3475,
-    "keywords": 4124,
+    "headlines": 3495,
+    "keywords": 4142,
     "perSource": [
       {
         "source": "Hacker News",
-        "count": 865
+        "count": 870
       },
       {
         "source": "はてなブックマーク",
-        "count": 870
+        "count": 875
       },
       {
         "source": "Zenn",
-        "count": 870
+        "count": 875
       },
       {
         "source": "Publickey",
-        "count": 870
+        "count": 875
       }
     ]
   },
@@ -293,18 +293,28 @@
         35,
         35
       ]
+    },
+    {
+      "week": "2026-W53",
+      "label": "12/28",
+      "counts": [
+        5,
+        5,
+        5,
+        5
+      ]
     }
   ],
   "keywordTotal": [
     {
       "key": "ai",
       "term": "AI",
-      "count": 720
+      "count": 725
     },
     {
       "key": "claude",
       "term": "Claude",
-      "count": 203
+      "count": 204
     },
     {
       "key": "aws",
@@ -334,12 +344,12 @@
     {
       "key": "javascript",
       "term": "JavaScript",
-      "count": 81
+      "count": 82
     },
     {
       "key": "llm",
       "term": "LLM",
-      "count": 79
+      "count": 80
     },
     {
       "key": "cloudflare",
@@ -394,12 +404,12 @@
     {
       "key": "typescript",
       "term": "TypeScript",
-      "count": 55
+      "count": 56
     },
     {
       "key": "database",
       "term": "database",
-      "count": 52
+      "count": 53
     },
     {
       "key": "mac",
@@ -409,18 +419,18 @@
     {
       "key": "anthropic",
       "term": "Anthropic",
-      "count": 42
+      "count": 43
     },
     {
       "key": "bun",
       "term": "Bun",
-      "count": 41
+      "count": 42
     }
   ],
   "keywordTrend": [
     {
       "term": "AI",
-      "total": 720,
+      "total": 725,
       "weekly": [
         1,
         21,
@@ -447,12 +457,13 @@
         31,
         32,
         12,
-        35
+        35,
+        5
       ]
     },
     {
       "term": "Claude",
-      "total": 203,
+      "total": 204,
       "weekly": [
         0,
         14,
@@ -479,7 +490,8 @@
         5,
         8,
         5,
-        6
+        6,
+        1
       ]
     },
     {
@@ -511,7 +523,8 @@
         23,
         8,
         2,
-        2
+        2,
+        0
       ]
     },
     {
@@ -543,7 +556,8 @@
         5,
         2,
         4,
-        3
+        3,
+        0
       ]
     },
     {
@@ -575,7 +589,8 @@
         1,
         4,
         1,
-        2
+        2,
+        0
       ]
     },
     {
@@ -607,7 +622,8 @@
         1,
         2,
         6,
-        3
+        3,
+        0
       ]
     },
     {
@@ -639,12 +655,13 @@
         4,
         1,
         2,
-        2
+        2,
+        0
       ]
     },
     {
       "term": "JavaScript",
-      "total": 81,
+      "total": 82,
       "weekly": [
         1,
         5,
@@ -671,7 +688,8 @@
         2,
         2,
         0,
-        9
+        9,
+        1
       ]
     }
   ],
@@ -701,7 +719,8 @@
     "11/30",
     "12/7",
     "12/14",
-    "12/21"
+    "12/21",
+    "12/28"
   ],
   "longevity": [
     {
