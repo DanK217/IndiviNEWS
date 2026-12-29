@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-28T00:33:58.731Z",
+  "generatedAt": "2026-12-29T03:28:01.700Z",
   "range": {
     "from": "2026-07-05",
-    "to": "2026-12-28",
-    "days": 175
+    "to": "2026-12-29",
+    "days": 176
   },
   "totals": {
-    "headlines": 3495,
-    "keywords": 4142,
+    "headlines": 3515,
+    "keywords": 4154,
     "perSource": [
       {
         "source": "Hacker News",
-        "count": 870
+        "count": 875
       },
       {
         "source": "はてなブックマーク",
-        "count": 875
+        "count": 880
       },
       {
         "source": "Zenn",
-        "count": 875
+        "count": 880
       },
       {
         "source": "Publickey",
-        "count": 875
+        "count": 880
       }
     ]
   },
@@ -298,10 +298,10 @@
       "week": "2026-W53",
       "label": "12/28",
       "counts": [
-        5,
-        5,
-        5,
-        5
+        10,
+        10,
+        10,
+        10
       ]
     }
   ],
@@ -309,7 +309,7 @@
     {
       "key": "ai",
       "term": "AI",
-      "count": 725
+      "count": 731
     },
     {
       "key": "claude",
@@ -319,7 +319,7 @@
     {
       "key": "aws",
       "term": "AWS",
-      "count": 167
+      "count": 168
     },
     {
       "key": "google",
@@ -329,7 +329,7 @@
     {
       "key": "code",
       "term": "Code",
-      "count": 146
+      "count": 147
     },
     {
       "key": "github",
@@ -344,7 +344,7 @@
     {
       "key": "javascript",
       "term": "JavaScript",
-      "count": 82
+      "count": 83
     },
     {
       "key": "llm",
@@ -357,14 +357,14 @@
       "count": 77
     },
     {
-      "key": "web",
-      "term": "Web",
+      "key": "rust",
+      "term": "Rust",
       "count": 77
     },
     {
-      "key": "rust",
-      "term": "Rust",
-      "count": 76
+      "key": "web",
+      "term": "Web",
+      "count": 77
     },
     {
       "key": "windows",
@@ -374,7 +374,7 @@
     {
       "key": "linux",
       "term": "Linux",
-      "count": 66
+      "count": 67
     },
     {
       "key": "microsoft",
@@ -397,13 +397,13 @@
       "count": 59
     },
     {
-      "key": "mcp",
-      "term": "MCP",
-      "count": 56
-    },
-    {
       "key": "typescript",
       "term": "TypeScript",
+      "count": 57
+    },
+    {
+      "key": "mcp",
+      "term": "MCP",
       "count": 56
     },
     {
@@ -424,13 +424,13 @@
     {
       "key": "bun",
       "term": "Bun",
-      "count": 42
+      "count": 43
     }
   ],
   "keywordTrend": [
     {
       "term": "AI",
-      "total": 725,
+      "total": 731,
       "weekly": [
         1,
         21,
@@ -458,7 +458,7 @@
         32,
         12,
         35,
-        5
+        11
       ]
     },
     {
@@ -496,7 +496,7 @@
     },
     {
       "term": "AWS",
-      "total": 167,
+      "total": 168,
       "weekly": [
         0,
         2,
@@ -524,7 +524,7 @@
         8,
         2,
         2,
-        0
+        1
       ]
     },
     {
@@ -562,7 +562,7 @@
     },
     {
       "term": "Code",
-      "total": 146,
+      "total": 147,
       "weekly": [
         0,
         11,
@@ -590,7 +590,7 @@
         4,
         1,
         2,
-        0
+        1
       ]
     },
     {
@@ -661,7 +661,7 @@
     },
     {
       "term": "JavaScript",
-      "total": 82,
+      "total": 83,
       "weekly": [
         1,
         5,
@@ -689,7 +689,7 @@
         2,
         0,
         9,
-        1
+        2
       ]
     }
   ],
@@ -812,8 +812,8 @@
       ]
     },
     {
-      "title": "Oracle CloudがGoogle TPU導入を発表、2027年に提供を開始。Oracle AI World 2026",
-      "url": "https://www.publickey1.jp/blog/26/oracle_cloudgoogle_tpu2027oracle_ai_world_2026.html",
+      "title": "BunがJavaScript/TypeScriptをマシンコードにコンパイルするAOTコンパイラを搭載",
+      "url": "https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html",
       "days": 8,
       "sources": [
         "Publickey"
