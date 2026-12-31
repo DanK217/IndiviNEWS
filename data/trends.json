@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-30T01:45:30.498Z",
+  "generatedAt": "2026-12-31T01:29:35.430Z",
   "range": {
     "from": "2026-07-05",
-    "to": "2026-12-30",
-    "days": 177
+    "to": "2026-12-31",
+    "days": 178
   },
   "totals": {
-    "headlines": 3535,
-    "keywords": 4163,
+    "headlines": 3555,
+    "keywords": 4176,
     "perSource": [
       {
         "source": "Hacker News",
-        "count": 880
+        "count": 885
       },
       {
         "source": "はてなブックマーク",
-        "count": 885
+        "count": 890
       },
       {
         "source": "Zenn",
-        "count": 885
+        "count": 890
       },
       {
         "source": "Publickey",
-        "count": 885
+        "count": 890
       }
     ]
   },
@@ -298,10 +298,10 @@
       "week": "2026-W53",
       "label": "12/28",
       "counts": [
-        15,
-        15,
-        15,
-        15
+        20,
+        20,
+        20,
+        20
       ]
     }
   ],
@@ -309,7 +309,7 @@
     {
       "key": "ai",
       "term": "AI",
-      "count": 736
+      "count": 742
     },
     {
       "key": "claude",
@@ -344,16 +344,21 @@
     {
       "key": "javascript",
       "term": "JavaScript",
-      "count": 84
+      "count": 85
     },
     {
       "key": "llm",
       "term": "LLM",
-      "count": 80
+      "count": 81
     },
     {
       "key": "rust",
       "term": "Rust",
+      "count": 78
+    },
+    {
+      "key": "web",
+      "term": "Web",
       "count": 78
     },
     {
@@ -362,14 +367,9 @@
       "count": 77
     },
     {
-      "key": "web",
-      "term": "Web",
-      "count": 77
-    },
-    {
       "key": "windows",
       "term": "Windows",
-      "count": 74
+      "count": 75
     },
     {
       "key": "linux",
@@ -394,12 +394,12 @@
     {
       "key": "postgresql",
       "term": "PostgreSQL",
-      "count": 59
+      "count": 60
     },
     {
       "key": "typescript",
       "term": "TypeScript",
-      "count": 58
+      "count": 59
     },
     {
       "key": "mcp",
@@ -409,28 +409,28 @@
     {
       "key": "database",
       "term": "database",
-      "count": 53
+      "count": 54
     },
     {
       "key": "mac",
       "term": "Mac",
-      "count": 49
+      "count": 50
     },
     {
       "key": "bun",
       "term": "Bun",
-      "count": 44
+      "count": 45
     },
     {
       "key": "amazon",
       "term": "Amazon",
-      "count": 43
+      "count": 44
     }
   ],
   "keywordTrend": [
     {
       "term": "AI",
-      "total": 736,
+      "total": 742,
       "weekly": [
         1,
         21,
@@ -458,7 +458,7 @@
         32,
         12,
         35,
-        16
+        22
       ]
     },
     {
@@ -661,7 +661,7 @@
     },
     {
       "term": "JavaScript",
-      "total": 84,
+      "total": 85,
       "weekly": [
         1,
         5,
@@ -689,7 +689,7 @@
         2,
         0,
         9,
-        3
+        4
       ]
     }
   ],
@@ -748,6 +748,14 @@
       ]
     },
     {
+      "title": "BunがJavaScript/TypeScriptをマシンコードにコンパイルするAOTコンパイラを搭載",
+      "url": "https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html",
+      "days": 10,
+      "sources": [
+        "Publickey"
+      ]
+    },
+    {
       "title": "PlanetScale、PostgreSQLのシャーディングを自動化して1億1800万QPSを達成。新DBサービス「Neki」をプレビュー公開",
       "url": "https://www.publickey1.jp/blog/26/planetscalepostgresql11800qpsdbneki.html",
       "days": 10,
@@ -772,6 +780,14 @@
       ]
     },
     {
+      "title": "Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に",
+      "url": "https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html",
+      "days": 9,
+      "sources": [
+        "Publickey"
+      ]
+    },
+    {
       "title": "Android、パスキーをパスワードマネージャ間で転送可能に。Googleパスワードマネージャ、1Password、Bitwarden、Dashlaneなどが対応",
       "url": "https://www.publickey1.jp/blog/26/androidgoogle1passwordbitwardendashlane.html",
       "days": 9,
@@ -780,8 +796,8 @@
       ]
     },
     {
-      "title": "BunがJavaScript/TypeScriptをマシンコードにコンパイルするAOTコンパイラを搭載",
-      "url": "https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html",
+      "title": "JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料ですべてのプログラミング言語に対応、AIエージェント標準搭載",
+      "url": "https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html",
       "days": 9,
       "sources": [
         "Publickey"
@@ -796,24 +812,8 @@
       ]
     },
     {
-      "title": "Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に",
-      "url": "https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html",
-      "days": 8,
-      "sources": [
-        "Publickey"
-      ]
-    },
-    {
       "title": "AWS LambdaでNext.jsやHonoなどNode.jsフレームワークとアプリをそのままデプロイ、実行できる「AWS Lambda Web Functions」発表",
       "url": "https://www.publickey1.jp/blog/26/aws_lambdanextjshononodejsaws_lambda_web_functions.html",
-      "days": 8,
-      "sources": [
-        "Publickey"
-      ]
-    },
-    {
-      "title": "AWS、DuckDBをAurora PostgreSQLに統合。ETL不要で直接データレイクを読み取り可能にしたと発表",
-      "url": "https://www.publickey1.jp/blog/26/awsduckdbaurora_postgresqletl.html",
       "days": 8,
       "sources": [
         "Publickey"
