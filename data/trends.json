@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-31T01:29:35.430Z",
+  "generatedAt": "2027-01-01T01:47:21.052Z",
   "range": {
     "from": "2026-07-05",
-    "to": "2026-12-31",
-    "days": 178
+    "to": "2027-01-01",
+    "days": 179
   },
   "totals": {
-    "headlines": 3555,
-    "keywords": 4176,
+    "headlines": 3575,
+    "keywords": 4181,
     "perSource": [
       {
         "source": "Hacker News",
-        "count": 885
+        "count": 890
       },
       {
         "source": "はてなブックマーク",
-        "count": 890
+        "count": 895
       },
       {
         "source": "Zenn",
-        "count": 890
+        "count": 895
       },
       {
         "source": "Publickey",
-        "count": 890
+        "count": 895
       }
     ]
   },
@@ -298,10 +298,10 @@
       "week": "2026-W53",
       "label": "12/28",
       "counts": [
-        20,
-        20,
-        20,
-        20
+        25,
+        25,
+        25,
+        25
       ]
     }
   ],
@@ -309,7 +309,7 @@
     {
       "key": "ai",
       "term": "AI",
-      "count": 742
+      "count": 747
     },
     {
       "key": "claude",
@@ -319,7 +319,7 @@
     {
       "key": "aws",
       "term": "AWS",
-      "count": 169
+      "count": 170
     },
     {
       "key": "google",
@@ -344,12 +344,12 @@
     {
       "key": "javascript",
       "term": "JavaScript",
-      "count": 85
+      "count": 86
     },
     {
       "key": "llm",
       "term": "LLM",
-      "count": 81
+      "count": 82
     },
     {
       "key": "rust",
@@ -369,12 +369,12 @@
     {
       "key": "windows",
       "term": "Windows",
-      "count": 75
+      "count": 76
     },
     {
       "key": "linux",
       "term": "Linux",
-      "count": 68
+      "count": 69
     },
     {
       "key": "microsoft",
@@ -382,14 +382,14 @@
       "count": 64
     },
     {
-      "key": "openai",
-      "term": "OpenAI",
+      "key": "agent",
+      "term": "Agent",
       "count": 62
     },
     {
-      "key": "agent",
-      "term": "Agent",
-      "count": 60
+      "key": "openai",
+      "term": "OpenAI",
+      "count": 62
     },
     {
       "key": "postgresql",
@@ -399,7 +399,7 @@
     {
       "key": "typescript",
       "term": "TypeScript",
-      "count": 59
+      "count": 60
     },
     {
       "key": "mcp",
@@ -419,18 +419,18 @@
     {
       "key": "bun",
       "term": "Bun",
-      "count": 45
+      "count": 46
     },
     {
       "key": "amazon",
       "term": "Amazon",
-      "count": 44
+      "count": 45
     }
   ],
   "keywordTrend": [
     {
       "term": "AI",
-      "total": 742,
+      "total": 747,
       "weekly": [
         1,
         21,
@@ -458,7 +458,7 @@
         32,
         12,
         35,
-        22
+        27
       ]
     },
     {
@@ -496,7 +496,7 @@
     },
     {
       "term": "AWS",
-      "total": 169,
+      "total": 170,
       "weekly": [
         0,
         2,
@@ -524,7 +524,7 @@
         8,
         2,
         2,
-        2
+        3
       ]
     },
     {
@@ -661,7 +661,7 @@
     },
     {
       "term": "JavaScript",
-      "total": 85,
+      "total": 86,
       "weekly": [
         1,
         5,
@@ -689,7 +689,7 @@
         2,
         0,
         9,
-        4
+        5
       ]
     }
   ],
@@ -732,6 +732,14 @@
       ]
     },
     {
+      "title": "BunがJavaScript/TypeScriptをマシンコードにコンパイルするAOTコンパイラを搭載",
+      "url": "https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html",
+      "days": 11,
+      "sources": [
+        "Publickey"
+      ]
+    },
+    {
       "title": "Devinが仮想環境でmacOSの提供開始。Macの実機不要でDevinがコード生成、テスト、デバッグ、実行、AppStore配信前のベータ公開まで実行",
       "url": "https://www.publickey1.jp/blog/26/devinmacosmacdevinappstore.html",
       "days": 11,
@@ -748,8 +756,16 @@
       ]
     },
     {
-      "title": "BunがJavaScript/TypeScriptをマシンコードにコンパイルするAOTコンパイラを搭載",
-      "url": "https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html",
+      "title": "Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に",
+      "url": "https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html",
+      "days": 10,
+      "sources": [
+        "Publickey"
+      ]
+    },
+    {
+      "title": "JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料ですべてのプログラミング言語に対応、AIエージェント標準搭載",
+      "url": "https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html",
       "days": 10,
       "sources": [
         "Publickey"
@@ -780,14 +796,6 @@
       ]
     },
     {
-      "title": "Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に",
-      "url": "https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html",
-      "days": 9,
-      "sources": [
-        "Publickey"
-      ]
-    },
-    {
       "title": "Android、パスキーをパスワードマネージャ間で転送可能に。Googleパスワードマネージャ、1Password、Bitwarden、Dashlaneなどが対応",
       "url": "https://www.publickey1.jp/blog/26/androidgoogle1passwordbitwardendashlane.html",
       "days": 9,
@@ -796,8 +804,8 @@
       ]
     },
     {
-      "title": "JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料ですべてのプログラミング言語に対応、AIエージェント標準搭載",
-      "url": "https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html",
+      "title": "国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所",
+      "url": "https://www.publickey1.jp/blog/26/ai3040.html",
       "days": 9,
       "sources": [
         "Publickey"
@@ -806,14 +814,6 @@
     {
       "title": "「Agent Plugins 1.0.0」発表、異なるAIエージェント間でもスキルやMCPサーバ設定が共通化へ。マイクロソフト、OpenAI、AWS、Googleらがサポート",
       "url": "https://www.publickey1.jp/blog/26/agent_plugins_100aimcpopenaiawsgoogle.html",
-      "days": 8,
-      "sources": [
-        "Publickey"
-      ]
-    },
-    {
-      "title": "AWS LambdaでNext.jsやHonoなどNode.jsフレームワークとアプリをそのままデプロイ、実行できる「AWS Lambda Web Functions」発表",
-      "url": "https://www.publickey1.jp/blog/26/aws_lambdanextjshononodejsaws_lambda_web_functions.html",
       "days": 8,
       "sources": [
         "Publickey"
