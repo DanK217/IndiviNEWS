@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2027-01-01T01:47:21.052Z",
+  "generatedAt": "2027-01-02T01:48:49.848Z",
   "range": {
     "from": "2026-07-05",
-    "to": "2027-01-01",
-    "days": 179
+    "to": "2027-01-02",
+    "days": 180
   },
   "totals": {
-    "headlines": 3575,
-    "keywords": 4181,
+    "headlines": 3595,
+    "keywords": 4193,
     "perSource": [
       {
         "source": "Hacker News",
-        "count": 890
+        "count": 895
       },
       {
         "source": "はてなブックマーク",
-        "count": 895
+        "count": 900
       },
       {
         "source": "Zenn",
-        "count": 895
+        "count": 900
       },
       {
         "source": "Publickey",
-        "count": 895
+        "count": 900
       }
     ]
   },
@@ -298,10 +298,10 @@
       "week": "2026-W53",
       "label": "12/28",
       "counts": [
-        25,
-        25,
-        25,
-        25
+        30,
+        30,
+        30,
+        30
       ]
     }
   ],
@@ -309,7 +309,7 @@
     {
       "key": "ai",
       "term": "AI",
-      "count": 747
+      "count": 754
     },
     {
       "key": "claude",
@@ -344,7 +344,7 @@
     {
       "key": "javascript",
       "term": "JavaScript",
-      "count": 86
+      "count": 87
     },
     {
       "key": "llm",
@@ -354,7 +354,7 @@
     {
       "key": "rust",
       "term": "Rust",
-      "count": 78
+      "count": 79
     },
     {
       "key": "web",
@@ -369,7 +369,7 @@
     {
       "key": "windows",
       "term": "Windows",
-      "count": 76
+      "count": 77
     },
     {
       "key": "linux",
@@ -379,7 +379,7 @@
     {
       "key": "microsoft",
       "term": "Microsoft",
-      "count": 64
+      "count": 65
     },
     {
       "key": "agent",
@@ -392,13 +392,13 @@
       "count": 62
     },
     {
-      "key": "postgresql",
-      "term": "PostgreSQL",
-      "count": 60
-    },
-    {
       "key": "typescript",
       "term": "TypeScript",
+      "count": 61
+    },
+    {
+      "key": "postgresql",
+      "term": "PostgreSQL",
       "count": 60
     },
     {
@@ -417,20 +417,20 @@
       "count": 50
     },
     {
-      "key": "bun",
-      "term": "Bun",
-      "count": 46
-    },
-    {
       "key": "amazon",
       "term": "Amazon",
-      "count": 45
+      "count": 47
+    },
+    {
+      "key": "bun",
+      "term": "Bun",
+      "count": 47
     }
   ],
   "keywordTrend": [
     {
       "term": "AI",
-      "total": 747,
+      "total": 754,
       "weekly": [
         1,
         21,
@@ -458,7 +458,7 @@
         32,
         12,
         35,
-        27
+        34
       ]
     },
     {
@@ -661,7 +661,7 @@
     },
     {
       "term": "JavaScript",
-      "total": 86,
+      "total": 87,
       "weekly": [
         1,
         5,
@@ -689,7 +689,7 @@
         2,
         0,
         9,
-        5
+        6
       ]
     }
   ],
@@ -734,6 +734,14 @@
     {
       "title": "BunがJavaScript/TypeScriptをマシンコードにコンパイルするAOTコンパイラを搭載",
       "url": "https://www.publickey1.jp/blog/26/bun_15javascripttypescriptaot.html",
+      "days": 12,
+      "sources": [
+        "Publickey"
+      ]
+    },
+    {
+      "title": "Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に",
+      "url": "https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html",
       "days": 11,
       "sources": [
         "Publickey"
@@ -748,25 +756,17 @@
       ]
     },
     {
-      "title": "npm代替を目指すセキュリティファーストなパッケージマネージャ「vlt」バージョン1.0に到達。npmのミラーレジストリ、プライベートレジストリも提供開始",
-      "url": "https://www.publickey1.jp/blog/26/npmvlt10npm.html",
+      "title": "JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料ですべてのプログラミング言語に対応、AIエージェント標準搭載",
+      "url": "https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html",
       "days": 11,
       "sources": [
         "Publickey"
       ]
     },
     {
-      "title": "Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に",
-      "url": "https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html",
-      "days": 10,
-      "sources": [
-        "Publickey"
-      ]
-    },
-    {
-      "title": "JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料ですべてのプログラミング言語に対応、AIエージェント標準搭載",
-      "url": "https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html",
-      "days": 10,
+      "title": "npm代替を目指すセキュリティファーストなパッケージマネージャ「vlt」バージョン1.0に到達。npmのミラーレジストリ、プライベートレジストリも提供開始",
+      "url": "https://www.publickey1.jp/blog/26/npmvlt10npm.html",
+      "days": 11,
       "sources": [
         "Publickey"
       ]
@@ -788,8 +788,24 @@
       ]
     },
     {
+      "title": "国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所",
+      "url": "https://www.publickey1.jp/blog/26/ai3040.html",
+      "days": 10,
+      "sources": [
+        "Publickey"
+      ]
+    },
+    {
       "title": "「Java 27」正式リリース。全環境でG1 GCがデフォルトに、TLS 1.3用に耐量子暗号のハイブリッドキー交換など新機能",
       "url": "https://www.publickey1.jp/blog/26/java_27g1_gctls_13.html",
+      "days": 9,
+      "sources": [
+        "Publickey"
+      ]
+    },
+    {
+      "title": "2026年にPublickeyでよく読まれた記事はどれ？ 年間人気記事トップ10発表！",
+      "url": "https://www.publickey1.jp/blog/26/2026publickey_10.html",
       "days": 9,
       "sources": [
         "Publickey"
@@ -799,22 +815,6 @@
       "title": "Android、パスキーをパスワードマネージャ間で転送可能に。Googleパスワードマネージャ、1Password、Bitwarden、Dashlaneなどが対応",
       "url": "https://www.publickey1.jp/blog/26/androidgoogle1passwordbitwardendashlane.html",
       "days": 9,
-      "sources": [
-        "Publickey"
-      ]
-    },
-    {
-      "title": "国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所",
-      "url": "https://www.publickey1.jp/blog/26/ai3040.html",
-      "days": 9,
-      "sources": [
-        "Publickey"
-      ]
-    },
-    {
-      "title": "「Agent Plugins 1.0.0」発表、異なるAIエージェント間でもスキルやMCPサーバ設定が共通化へ。マイクロソフト、OpenAI、AWS、Googleらがサポート",
-      "url": "https://www.publickey1.jp/blog/26/agent_plugins_100aimcpopenaiawsgoogle.html",
-      "days": 8,
       "sources": [
         "Publickey"
       ]
